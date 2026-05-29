@@ -1,0 +1,82 @@
+body {
+    background: 
+    linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ),
+    url(img/фон2.jpg);
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+}
+
+h1 {
+    font-size: 50px;
+    background: linear-gradient(to right, rgb(136, 16, 16), white);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    font-style: italic;
+}
+
+p {
+    color: aliceblue;
+    font-weight: bold;
+    font-style: italic;
+    padding: 30px;
+    font-size: 28px;
+    text-align: center;
+}
+
+h2 {
+    color: aliceblue;
+    font-weight: bold;
+    font-style: italic;
+    padding: 30px;
+    font-size: 35px;
+    text-align: center;
+}
+
+.video1 {
+    max-width: 100%;
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #fff;
+}
+
+img {
+    width: 20%;
+    height: 40%;
+    border: 3px solid #fff;
+}
+
+.button {
+    text-align: center;
+    margin-top: 70px; /*расстояние от текста сверху*/
+    margin-bottom: 80px; /*отступ от конца страницы*/
+}
+
+a {
+    padding: 12px 24px;
+    font-size: 25px;
+    color: rgb(44, 136, 159);
+    background-color: #fff;
+    border: 1px solid #fff;
+    border-radius: 15px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.container {
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    display: flex;
+    gap: 10px; /* расстояние между блоками */
+    margin: 0 auto;
+    flex-wrap: wrap;
+}

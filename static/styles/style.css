@@ -1,0 +1,59 @@
+body {
+    background-color: #57795c;
+    margin: 0;
+}
+
+.cap {
+    position: relative;
+}
+
+.text {
+    position: absolute;
+    color: #fff;
+    background-color: #57795c;
+    border-radius: 40%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+
+    white-space: nowrap; /* запрет на перенос */
+    font-size: clamp(16px, 3vw, 35px); /*даптивный текст */
+    width: fit-content; /*рамка под текст */
+    padding: 12px;
+
+    z-index: 2; /*порядок элементов */
+}
+
+
+img {
+    max-width: 100%;
+    display: block;
+    filter: blur(3px);
+
+    z-index: 1;
+}
+
+.link1 {
+    position: absolute;
+    top: 70%; /* регулировка положения */
+    left: 50%;
+    transform: translateX(-50%);
+
+    z-index: 2;
+}
+
+a {
+    display: inline-block;
+    padding: 6px 14px;
+    font-size: 16px;
+    color: white;
+    background-color: #045c13;
+    border: 1px solid #fff;
+    border-radius: 15px;
+    text-decoration: none;
+
+    width: 80px; /*фиксиорованная ширина*/
+    height: 15px; /*фиксированная высота*/
+}
+
